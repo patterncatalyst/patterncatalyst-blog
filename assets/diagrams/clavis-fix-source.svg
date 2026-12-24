@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" font-family="'Red Hat Text', system-ui, sans-serif" role="img">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker><marker id="am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8650a"/></marker></defs>
+<rect x="20" y="40" width="1160" height="300" rx="12" fill="#fafafa" stroke="#ddd"/>
+<text x="32" y="60" font-size="12" font-weight="700" fill="#888">Where the fixed version comes from</text>
+<rect x="40" y="140" width="230" height="90" rx="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="155.0" y="183.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Finding</text>
+<text x="155.0" y="200.0" font-size="11.5" fill="#555555" text-anchor="middle">CVE in a running image</text>
+<rect x="330" y="140" width="250" height="90" rx="9" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="455.0" y="183.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Fix on a line</text>
+<text x="455.0" y="200.0" font-size="11.5" fill="#555555" text-anchor="middle">you can take?</text>
+<rect x="650" y="70" width="250" height="90" rx="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="775.0" y="113.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Upstream release</text>
+<text x="775.0" y="130.0" font-size="11.5" fill="#555555" text-anchor="middle">Renovate proposes the bump</text>
+<rect x="650" y="220" width="250" height="90" rx="9" fill="#fff8ef" stroke="#e8870c" stroke-width="2"/>
+<text x="775.0" y="263.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Lightwell remediated build</text>
+<text x="775.0" y="280.0" font-size="11.5" fill="#555555" text-anchor="middle">same line, .rhlw suffix</text>
+<rect x="960" y="140" width="200" height="90" rx="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="1060.0" y="183.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Same pipeline</text>
+<text x="1060.0" y="200.0" font-size="11.5" fill="#555555" text-anchor="middle">SBOM, gate, sign, admit</text>
+<path d="M270,185 L330,185" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<path d="M580,165 L650,115" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<text x="621.0" y="134.0" font-size="11" fill="#ffffff" stroke="#ffffff" stroke-width="3" paint-order="stroke" text-anchor="middle">yes</text>
+<text x="621.0" y="134.0" font-size="11" fill="#555" text-anchor="middle">yes</text>
+<path d="M580,205 L650,265" fill="none" stroke="#b8650a" stroke-width="2" marker-end="url(#am)"/>
+<text x="621.0" y="229.0" font-size="11" fill="#ffffff" stroke="#ffffff" stroke-width="3" paint-order="stroke" text-anchor="middle">no</text>
+<text x="621.0" y="229.0" font-size="11" fill="#b8650a" text-anchor="middle">no</text>
+<path d="M900,115 L960,165" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<path d="M900,265 L960,205" fill="none" stroke="#b8650a" stroke-width="2" marker-end="url(#am)"/>
+</svg>
