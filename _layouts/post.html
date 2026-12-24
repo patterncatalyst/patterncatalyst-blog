@@ -45,6 +45,9 @@ layout: default
       <a class="post-article__kicker" href="{{ '/category/' | append: post_category | append: '/' | relative_url }}">{{ post_category }}</a>
       {%- endif -%}
       <h1 class="post-article__title">{{ page.title }}</h1>
+      {%- if page.subtitle -%}
+      <p class="post-article__subtitle">{{ page.subtitle }}</p>
+      {%- endif -%}
       <p class="post-article__byline">
         <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
         <span aria-hidden="true">·</span>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" font-family="'Red Hat Text', system-ui, sans-serif" role="img">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker><marker id="am" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8650a"/></marker></defs>
+<rect x="20" y="40" width="1160" height="330" rx="12" fill="#fafafa" stroke="#ddd"/>
+<text x="32" y="60" font-size="12" font-weight="700" fill="#888">One pipeline run, in order</text>
+<rect x="40" y="90" width="170" height="80" rx="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="125.0" y="128.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Build</text>
+<text x="125.0" y="145.0" font-size="11.5" fill="#555555" text-anchor="middle">Shipwright BuildRun</text>
+<rect x="230" y="90" width="170" height="80" rx="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="315.0" y="128.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">SBOM</text>
+<text x="315.0" y="145.0" font-size="11.5" fill="#555555" text-anchor="middle">Syft, SPDX</text>
+<rect x="420" y="90" width="170" height="80" rx="9" fill="#fff8ef" stroke="#e8870c" stroke-width="2"/>
+<text x="505.0" y="128.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Scan gate</text>
+<text x="505.0" y="145.0" font-size="11.5" fill="#555555" text-anchor="middle">roxctl image check</text>
+<rect x="610" y="90" width="170" height="80" rx="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="695.0" y="128.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Emit image</text>
+<text x="695.0" y="145.0" font-size="11.5" fill="#555555" text-anchor="middle">only after the gate</text>
+<rect x="800" y="90" width="170" height="80" rx="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="885.0" y="128.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Sign</text>
+<text x="885.0" y="145.0" font-size="11.5" fill="#555555" text-anchor="middle">Tekton Chains, x509</text>
+<rect x="990" y="90" width="170" height="80" rx="9" fill="#fff8ef" stroke="#e8870c" stroke-width="2"/>
+<text x="1075.0" y="128.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Admit</text>
+<text x="1075.0" y="145.0" font-size="11.5" fill="#555555" text-anchor="middle">RHACS trusted signer</text>
+<rect x="420" y="250" width="170" height="80" rx="9" fill="#f4f4f4" stroke="#888888" stroke-width="1.5"/>
+<text x="505.0" y="288.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Run fails</text>
+<text x="505.0" y="305.0" font-size="11.5" fill="#555555" text-anchor="middle">nothing is signed</text>
+<rect x="990" y="250" width="170" height="80" rx="9" fill="#f4f4f4" stroke="#888888" stroke-width="1.5"/>
+<text x="1075.0" y="288.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Blocked</text>
+<text x="1075.0" y="305.0" font-size="11.5" fill="#555555" text-anchor="middle">no clavis signature</text>
+<path d="M210,130 L230,130" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<path d="M400,130 L420,130" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<path d="M590,130 L610,130" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<path d="M780,130 L800,130" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<path d="M970,130 L990,130" fill="none" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<path d="M505,170 L505,250" fill="none" stroke="#b8650a" stroke-width="2" marker-end="url(#am)"/>
+<text x="511.0" y="204.0" font-size="11" fill="#ffffff" stroke="#ffffff" stroke-width="3" paint-order="stroke" text-anchor="middle">fixable CVE</text>
+<text x="511.0" y="204.0" font-size="11" fill="#b8650a" text-anchor="middle">fixable CVE</text>
+<path d="M1075,170 L1075,250" fill="none" stroke="#b8650a" stroke-width="2" marker-end="url(#am)"/>
+<text x="1081.0" y="204.0" font-size="11" fill="#ffffff" stroke="#ffffff" stroke-width="3" paint-order="stroke" text-anchor="middle">wrong signer</text>
+<text x="1081.0" y="204.0" font-size="11" fill="#b8650a" text-anchor="middle">wrong signer</text>
+</svg>
