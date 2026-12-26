@@ -56,11 +56,11 @@ always names exact bytes.
 ## The pipeline is a sequence of gates
 
 {% include excalidraw.html file="clavis-pipeline-gates"
-   alt="Six steps in order: build with a Shipwright BuildRun, SBOM with Syft in SPDX, scan gate with roxctl image check, emit image only after the gate, sign with Tekton Chains using an x509 key, and admit with the RHACS trusted signer policy. A fixable CVE at the scan gate fails the run and nothing is signed. A wrong signer at admission blocks the workload."
+   alt="Six steps in order: build with a Shipwright BuildRun, SBOM with Syft (SPDX for Java, CycloneDX for Python), scan gate with roxctl image check, emit image only after the gate, sign with Tekton Chains using an x509 key, and admit with the RHACS trusted signer policy. A fixable CVE at the scan gate fails the run and nothing is signed. A wrong signer at admission blocks the workload."
    caption="Each gate can stop the image before the next step sees it" %}
 
 Both lanes run the same Tekton shape. A Shipwright BuildRun produces the
-image, Syft writes an SPDX SBOM, and then the scan gate runs `roxctl image
+image, Syft writes an SBOM (SPDX in the Java lane, CycloneDX in the Python lane), and then the scan gate runs `roxctl image
 check` against the image by digest:
 
 ```yaml
